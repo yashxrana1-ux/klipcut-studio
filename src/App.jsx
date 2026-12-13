@@ -843,7 +843,7 @@ export function App() {
                 type="button"
                 onClick={handleCheckUpdate}
                 title={updateInfo?.message || 'Check for app updates'}
-                className="hidden items-center gap-1.5 rounded-xl border border-white/[0.1] bg-[#0b0b0d] px-2.5 py-2 text-xs text-[#b4b4b0] hover:text-white xl:inline-flex"
+                className="hidden items-center gap-1.5 rounded-xl border border-white/[0.1] bg-[#0b0b0d] px-2.5 py-2 text-xs text-[#b4b4b0] hover:text-white sm:inline-flex"
               >
                 <RefreshCw className={`h-3.5 w-3.5 ${updateInfo?.checking ? 'animate-spin text-[#4d7cff]' : ''}`} />
                 <span>{updateInfo?.message ? updateInfo.message : 'Updates'}</span>
