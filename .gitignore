@@ -1,0 +1,8 @@
+node_modules/
+dist/
+release/
+.env
+server/klipcut.db*
+server/db.json
+server/media/
+server/tmp/
