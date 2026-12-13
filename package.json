@@ -20,7 +20,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "YOUR_GITHUB_USERNAME",
+        "owner": "yashxrana1-ux",
         "repo": "klipcut-studio"
       }
     ],
